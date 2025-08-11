@@ -1,0 +1,1 @@
+variable "region" { type = string description = "AWS region" default = "ap-northeast-1" } provider "aws" { region = var.region }

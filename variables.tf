@@ -1,0 +1,1 @@
+variable "bucket_name" { type = string description = "Unique S3 bucket name" default = null }
